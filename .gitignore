@@ -12,6 +12,7 @@ __pycache__/
 *.pyc
 src/data/sources/mcdonalds-pl-offers.json
 src/data/sources/mcdonalds-pl-restaurants.json
+.cache/
 src/data/sources/kfc-pl-web*.json
 src/data/sources/*-prices.json
 src/data/sources/*-menumcd.json

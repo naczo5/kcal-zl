@@ -9,7 +9,8 @@
     "preview": "vite preview",
     "validate": "node scripts/validate-data.mjs",
     "find-nutrition": "node scripts/find-nutrition.mjs",
-    "generate-embeds": "node scripts/generate-seo-and-embeds.mjs"
+    "generate-embeds": "node scripts/generate-seo-and-embeds.mjs",
+    "check-coupons": "node scripts/check-kfc-coupons.mjs"
   },
   "dependencies": {
     "lucide-react": "^0.511.0",

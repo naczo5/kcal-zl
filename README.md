@@ -31,6 +31,7 @@ Zestawienie ofert, zestawów i kuponów fast food w Polsce sortowanych według p
 - [src/data/creator-catalog.json](./src/data/creator-catalog.json) — pełny katalog pozycji do kreatora kalorii generowany z oficjalnych tabel przez `generate-seo-and-embeds.mjs`.
 - [scripts/generate-seo-and-embeds.mjs](./scripts/generate-seo-and-embeds.mjs) — generator danych strukturalnych JSON-LD, kart SVG (`public/embeds/`) oraz katalogu kreatora.
 - [scripts/validate-data.mjs](./scripts/validate-data.mjs) — walidacja spójności identyfikatorów, oficjalnych źródeł, kategorii, makr, higieny danych i obrazków.
+- [scripts/check-kfc-coupons.mjs](./scripts/check-kfc-coupons.mjs) — kontrola dryfu kuponów KFC (nowe kupony, zmiany cen, kupony wygasłe) uruchamiana ręcznie lub cyklicznie przez GitHub Actions.
 
 ## Komendy
 
@@ -39,4 +40,5 @@ npm install
 npm run validate
 npm run dev
 npm run build
+npm run check-coupons   # porównuje kupony KFC z kfc.pl/menu/namiejscu z src/data/offers.json
 ```
