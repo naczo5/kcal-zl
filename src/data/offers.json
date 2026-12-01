@@ -1770,5 +1770,542 @@
     "quantity": 2
    }
   ]
+ },
+ {
+  "id": "kfc-oferta-longer",
+  "brandId": "kfc",
+  "name": "Longer",
+  "offerType": "regular",
+  "pricePln": 7.49,
+  "priceNote": "Cena z menu na miejscu.",
+  "description": "Podłużna bułka z chrupiącą polędwiczką, sałatą i ketchupem.",
+  "addedAt": "2026-12-01",
+  "validUntil": null,
+  "source": {
+   "label": "Menu KFC Polska (ceny na miejscu)",
+   "url": "https://kfc.pl/menu/namiejscu",
+   "priceVerifiedBy": "menu"
+  },
+  "slots": [
+   {
+    "id": "main",
+    "label": "Longer",
+    "defaultItemId": "kfc-longer",
+    "options": [
+     {
+      "itemId": "kfc-longer",
+      "priceDeltaPln": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "kfc-oferta-cheeseburger",
+  "brandId": "kfc",
+  "name": "Cheeseburger",
+  "offerType": "regular",
+  "pricePln": 7.49,
+  "priceNote": "Cena z menu na miejscu.",
+  "description": "Klasyczny cheeseburger KFC.",
+  "addedAt": "2026-12-01",
+  "validUntil": null,
+  "source": {
+   "label": "Menu KFC Polska (ceny na miejscu)",
+   "url": "https://kfc.pl/menu/namiejscu",
+   "priceVerifiedBy": "menu"
+  },
+  "slots": [
+   {
+    "id": "main",
+    "label": "Cheeseburger",
+    "defaultItemId": "kfc-cheeseburger",
+    "options": [
+     {
+      "itemId": "kfc-cheeseburger",
+      "priceDeltaPln": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "kfc-oferta-itwist",
+  "brandId": "kfc",
+  "name": "iTwist",
+  "offerType": "regular",
+  "pricePln": 7.49,
+  "priceNote": "Cena z menu na miejscu.",
+  "description": "Wrap z Bitesami, pomidorem, sałatą i sosem majonezowym.",
+  "addedAt": "2026-12-01",
+  "validUntil": null,
+  "source": {
+   "label": "Menu KFC Polska (ceny na miejscu)",
+   "url": "https://kfc.pl/menu/namiejscu",
+   "priceVerifiedBy": "menu"
+  },
+  "slots": [
+   {
+    "id": "main",
+    "label": "iTwist",
+    "defaultItemId": "kfc-itwist",
+    "options": [
+     {
+      "itemId": "kfc-itwist",
+      "priceDeltaPln": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "kfc-oferta-frytki",
+  "brandId": "kfc",
+  "name": "Frytki",
+  "offerType": "regular",
+  "pricePln": 5.99,
+  "priceNote": "Cena z menu na miejscu.",
+  "description": "Frytki 80 g.",
+  "addedAt": "2026-12-01",
+  "validUntil": null,
+  "source": {
+   "label": "Menu KFC Polska (ceny na miejscu)",
+   "url": "https://kfc.pl/menu/namiejscu",
+   "priceVerifiedBy": "menu"
+  },
+  "slots": [
+   {
+    "id": "main",
+    "label": "Frytki",
+    "defaultItemId": "kfc-frytki",
+    "options": [
+     {
+      "itemId": "kfc-frytki",
+      "priceDeltaPln": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "kfc-oferta-frytki-duze",
+  "brandId": "kfc",
+  "name": "Duże Frytki",
+  "offerType": "regular",
+  "pricePln": 8.99,
+  "priceNote": "Cena z menu na miejscu.",
+  "description": "Duża porcja frytek.",
+  "addedAt": "2026-12-01",
+  "validUntil": null,
+  "source": {
+   "label": "Menu KFC Polska (ceny na miejscu)",
+   "url": "https://kfc.pl/menu/namiejscu",
+   "priceVerifiedBy": "menu"
+  },
+  "slots": [
+   {
+    "id": "main",
+    "label": "Duże Frytki",
+    "defaultItemId": "kfc-frytki-duze",
+    "options": [
+     {
+      "itemId": "kfc-frytki-duze",
+      "priceDeltaPln": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "kfc-oferta-kubelek-frytek",
+  "brandId": "kfc",
+  "name": "Kubełek Frytek",
+  "offerType": "regular",
+  "pricePln": 9.99,
+  "priceNote": "Cena z menu na miejscu.",
+  "description": "Kubełek frytek 240 g.",
+  "addedAt": "2026-12-01",
+  "validUntil": null,
+  "source": {
+   "label": "Menu KFC Polska (ceny na miejscu)",
+   "url": "https://kfc.pl/menu/namiejscu",
+   "priceVerifiedBy": "menu"
+  },
+  "slots": [
+   {
+    "id": "main",
+    "label": "Kubełek Frytek",
+    "defaultItemId": "kfc-frytki-kubelek",
+    "options": [
+     {
+      "itemId": "kfc-frytki-kubelek",
+      "priceDeltaPln": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "kfc-oferta-kentucky-gold-fries",
+  "brandId": "kfc",
+  "name": "Kentucky Gold Fries",
+  "offerType": "regular",
+  "pricePln": 9.99,
+  "priceNote": "Cena z menu na miejscu.",
+  "description": "Duże frytki oblane sosem Kentucky Gold.",
+  "addedAt": "2026-12-01",
+  "validUntil": null,
+  "source": {
+   "label": "Menu KFC Polska (ceny na miejscu)",
+   "url": "https://kfc.pl/menu/namiejscu",
+   "priceVerifiedBy": "menu"
+  },
+  "slots": [
+   {
+    "id": "main",
+    "label": "Kentucky Gold Fries",
+    "defaultItemId": "kfc-kentucky-gold-fries",
+    "options": [
+     {
+      "itemId": "kfc-kentucky-gold-fries",
+      "priceDeltaPln": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "kfc-oferta-zinger",
+  "brandId": "kfc",
+  "name": "Zinger Burger",
+  "offerType": "regular",
+  "pricePln": 19.99,
+  "priceNote": "Cena z menu na miejscu.",
+  "description": "Ostry burger z filetem Zinger.",
+  "addedAt": "2026-12-01",
+  "validUntil": null,
+  "source": {
+   "label": "Menu KFC Polska (ceny na miejscu)",
+   "url": "https://kfc.pl/menu/namiejscu",
+   "priceVerifiedBy": "menu"
+  },
+  "slots": [
+   {
+    "id": "main",
+    "label": "Zinger Burger",
+    "defaultItemId": "kfc-zinger",
+    "options": [
+     {
+      "itemId": "kfc-zinger",
+      "priceDeltaPln": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "kfc-oferta-grander",
+  "brandId": "kfc",
+  "name": "Grander Burger",
+  "offerType": "regular",
+  "pricePln": 24.99,
+  "priceNote": "Cena z menu na miejscu.",
+  "description": "Burger z Granderem, bekonem, cheddarem i sosem BBQ.",
+  "addedAt": "2026-12-01",
+  "validUntil": null,
+  "source": {
+   "label": "Menu KFC Polska (ceny na miejscu)",
+   "url": "https://kfc.pl/menu/namiejscu",
+   "priceVerifiedBy": "menu"
+  },
+  "slots": [
+   {
+    "id": "main",
+    "label": "Grander Burger",
+    "defaultItemId": "kfc-grander",
+    "options": [
+     {
+      "itemId": "kfc-grander",
+      "priceDeltaPln": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "kfc-oferta-twister",
+  "brandId": "kfc",
+  "name": "Twister",
+  "offerType": "regular",
+  "pricePln": 19.99,
+  "priceNote": "Cena z menu na miejscu.",
+  "description": "Wrap z 2x Strips, pomidorem, sałatą i sosem majonezowym.",
+  "addedAt": "2026-12-01",
+  "validUntil": null,
+  "source": {
+   "label": "Menu KFC Polska (ceny na miejscu)",
+   "url": "https://kfc.pl/menu/namiejscu",
+   "priceVerifiedBy": "menu"
+  },
+  "slots": [
+   {
+    "id": "main",
+    "label": "Twister",
+    "defaultItemId": "kfc-twister-classic",
+    "options": [
+     {
+      "itemId": "kfc-twister-classic",
+      "priceDeltaPln": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "kfc-oferta-qurrito",
+  "brandId": "kfc",
+  "name": "Qurrito",
+  "offerType": "regular",
+  "pricePln": 21.99,
+  "priceNote": "Cena z menu na miejscu.",
+  "description": "Tortilla z kurczakiem, ryżem i sosem.",
+  "addedAt": "2026-12-01",
+  "validUntil": null,
+  "source": {
+   "label": "Menu KFC Polska (ceny na miejscu)",
+   "url": "https://kfc.pl/menu/namiejscu",
+   "priceVerifiedBy": "menu"
+  },
+  "slots": [
+   {
+    "id": "main",
+    "label": "Qurrito",
+    "defaultItemId": "kfc-qurrito",
+    "options": [
+     {
+      "itemId": "kfc-qurrito",
+      "priceDeltaPln": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "kfc-oferta-qurrito-grande",
+  "brandId": "kfc",
+  "name": "Qurrito Grande",
+  "offerType": "regular",
+  "pricePln": 25.99,
+  "priceNote": "Cena z menu na miejscu.",
+  "description": "Większa wersja Qurrito.",
+  "addedAt": "2026-12-01",
+  "validUntil": null,
+  "source": {
+   "label": "Menu KFC Polska (ceny na miejscu)",
+   "url": "https://kfc.pl/menu/namiejscu",
+   "priceVerifiedBy": "menu"
+  },
+  "slots": [
+   {
+    "id": "main",
+    "label": "Qurrito Grande",
+    "defaultItemId": "kfc-qurrito-grande",
+    "options": [
+     {
+      "itemId": "kfc-qurrito-grande",
+      "priceDeltaPln": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "kfc-oferta-mega-pocket",
+  "brandId": "kfc",
+  "name": "Mega Pocket",
+  "offerType": "regular",
+  "pricePln": 25.99,
+  "priceNote": "Cena z menu na miejscu.",
+  "description": "Mega Pocket z kurczakiem i warzywami.",
+  "addedAt": "2026-12-01",
+  "validUntil": null,
+  "source": {
+   "label": "Menu KFC Polska (ceny na miejscu)",
+   "url": "https://kfc.pl/menu/namiejscu",
+   "priceVerifiedBy": "menu"
+  },
+  "slots": [
+   {
+    "id": "main",
+    "label": "Mega Pocket",
+    "defaultItemId": "kfc-mega-pocket",
+    "options": [
+     {
+      "itemId": "kfc-mega-pocket",
+      "priceDeltaPln": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "kfc-oferta-wrapper-kentucky-gold",
+  "brandId": "kfc",
+  "name": "Kentucky Gold Wrapper",
+  "offerType": "regular",
+  "pricePln": 26.99,
+  "priceNote": "Cena z menu na miejscu.",
+  "description": "Wrapper w sosie Kentucky Gold.",
+  "addedAt": "2026-12-01",
+  "validUntil": null,
+  "source": {
+   "label": "Menu KFC Polska (ceny na miejscu)",
+   "url": "https://kfc.pl/menu/namiejscu",
+   "priceVerifiedBy": "menu"
+  },
+  "slots": [
+   {
+    "id": "main",
+    "label": "Kentucky Gold Wrapper",
+    "defaultItemId": "kfc-wrapper-kentucky-gold",
+    "options": [
+     {
+      "itemId": "kfc-wrapper-kentucky-gold",
+      "priceDeltaPln": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "kfc-oferta-3-hot-wings",
+  "brandId": "kfc",
+  "name": "3 Hot Wings",
+  "offerType": "regular",
+  "pricePln": 10.99,
+  "priceNote": "Cena z menu na miejscu.",
+  "description": "Trzy pikantne skrzydełka w panierce.",
+  "addedAt": "2026-12-01",
+  "validUntil": null,
+  "source": {
+   "label": "Menu KFC Polska (ceny na miejscu)",
+   "url": "https://kfc.pl/menu/namiejscu",
+   "priceVerifiedBy": "menu"
+  },
+  "slots": [
+   {
+    "id": "main",
+    "label": "3 Hot Wings",
+    "defaultItemId": "kfc-hot-wings",
+    "options": [
+     {
+      "itemId": "kfc-hot-wings",
+      "priceDeltaPln": 0
+     }
+    ],
+    "quantity": 3
+   }
+  ]
+ },
+ {
+  "id": "kfc-oferta-5-hot-wings",
+  "brandId": "kfc",
+  "name": "5 Hot Wings",
+  "offerType": "regular",
+  "pricePln": 16.99,
+  "priceNote": "Cena z menu na miejscu.",
+  "description": "Pięć pikantnych skrzydełek w panierce.",
+  "addedAt": "2026-12-01",
+  "validUntil": null,
+  "source": {
+   "label": "Menu KFC Polska (ceny na miejscu)",
+   "url": "https://kfc.pl/menu/namiejscu",
+   "priceVerifiedBy": "menu"
+  },
+  "slots": [
+   {
+    "id": "main",
+    "label": "5 Hot Wings",
+    "defaultItemId": "kfc-hot-wings",
+    "options": [
+     {
+      "itemId": "kfc-hot-wings",
+      "priceDeltaPln": 0
+     }
+    ],
+    "quantity": 5
+   }
+  ]
+ },
+ {
+  "id": "kfc-oferta-kubelek-20-hot-wings",
+  "brandId": "kfc",
+  "name": "Kubełek 20 Hot Wings",
+  "offerType": "regular",
+  "pricePln": 29.73,
+  "priceNote": "Cena z menu na miejscu.",
+  "description": "Kubełek z dwudziestoma Hot Wings.",
+  "addedAt": "2026-12-01",
+  "validUntil": null,
+  "source": {
+   "label": "Menu KFC Polska (ceny na miejscu)",
+   "url": "https://kfc.pl/menu/namiejscu",
+   "priceVerifiedBy": "menu"
+  },
+  "slots": [
+   {
+    "id": "main",
+    "label": "Kubełek 20 Hot Wings",
+    "defaultItemId": "kfc-hot-wings",
+    "options": [
+     {
+      "itemId": "kfc-hot-wings",
+      "priceDeltaPln": 0
+     }
+    ],
+    "quantity": 20
+   }
+  ]
+ },
+ {
+  "id": "kfc-oferta-3-strips-sos",
+  "brandId": "kfc",
+  "name": "3 Hot & Spicy Strips + sos",
+  "offerType": "regular",
+  "pricePln": 15.99,
+  "priceNote": "Cena z menu na miejscu.",
+  "description": "Trzy pikantne polędwiczki z sosem.",
+  "addedAt": "2026-12-01",
+  "validUntil": null,
+  "source": {
+   "label": "Menu KFC Polska (ceny na miejscu)",
+   "url": "https://kfc.pl/menu/namiejscu",
+   "priceVerifiedBy": "menu"
+  },
+  "slots": [
+   {
+    "id": "main",
+    "label": "3 Hot & Spicy Strips + sos",
+    "defaultItemId": "kfc-hot-spicy-strips",
+    "options": [
+     {
+      "itemId": "kfc-hot-spicy-strips",
+      "priceDeltaPln": 0
+     }
+    ],
+    "quantity": 3
+   },
+   {
+    "id": "sos",
+    "label": "Sos",
+    "defaultItemId": "kfc-sos-kentucky-gold-dip",
+    "options": [
+     {
+      "itemId": "kfc-sos-kentucky-gold-dip",
+      "priceDeltaPln": 0
+     }
+    ]
+   }
+  ]
  }
 ]
