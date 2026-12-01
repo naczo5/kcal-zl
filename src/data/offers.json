@@ -866,7 +866,7 @@
  {
   "id": "kfc-kupon-2x-itwist-frytki",
   "brandId": "kfc",
-  "name": "2x iTwist + frytki",
+  "name": "2x iTwist + Frytki",
   "offerType": "coupon",
   "pricePln": 15,
   "priceNote": "Kupon KFC Polska.",
@@ -874,8 +874,8 @@
   "addedAt": "2026-11-26",
   "validUntil": null,
   "source": {
-   "label": "Kupony KFC Polska",
-   "url": "https://kfc.pl/kupony",
+   "label": "Kupony KFC Polska (aplikacja i strona)",
+   "url": "https://kfc.pl/menu/namiejscu",
    "priceVerifiedBy": "menu"
   },
   "slots": [
@@ -908,7 +908,7 @@
  {
   "id": "kfc-kupon-grander-2-strips-frytki",
   "brandId": "kfc",
-  "name": "Grander Burger + 2x Strips + frytki",
+  "name": "Grander + 2x Strips + Frytki",
   "offerType": "coupon",
   "pricePln": 25,
   "priceNote": "Kupon KFC Polska.",
@@ -916,8 +916,8 @@
   "addedAt": "2026-11-26",
   "validUntil": null,
   "source": {
-   "label": "Kupony KFC Polska",
-   "url": "https://kfc.pl/kupony",
+   "label": "Kupony KFC Polska (aplikacja i strona)",
+   "url": "https://kfc.pl/menu/namiejscu",
    "priceVerifiedBy": "menu"
   },
   "slots": [
@@ -959,159 +959,6 @@
   "image": "./images/offers/kfc-kupon-grander-2-strips-frytki.png"
  },
  {
-  "id": "kfc-kupon-2x-longer",
-  "brandId": "kfc",
-  "name": "2x Longer",
-  "offerType": "coupon",
-  "pricePln": 10,
-  "priceNote": "Kupon KFC Polska.",
-  "description": "Dwa Longery.",
-  "addedAt": "2026-11-26",
-  "validUntil": null,
-  "source": {
-   "label": "Kupony KFC Polska",
-   "url": "https://kfc.pl/kupony",
-   "priceVerifiedBy": "menu"
-  },
-  "slots": [
-   {
-    "id": "longer",
-    "label": "Longer",
-    "defaultItemId": "kfc-longer",
-    "options": [
-     {
-      "itemId": "kfc-longer",
-      "priceDeltaPln": 0
-     }
-    ],
-    "quantity": 2
-   }
-  ],
-  "image": "./images/offers/kfc-kupon-2x-longer.png"
- },
- {
-  "id": "kfc-kupon-kubelek-miesiaca",
-  "brandId": "kfc",
-  "name": "Kubełek Miesiąca (4x Strips + 4x Hot Wings + 4x Nóżka + 2x Frytki)",
-  "offerType": "coupon",
-  "pricePln": 38.73,
-  "priceNote": "Kupon KFC Polska.",
-  "description": "Kubełek miesiąca: 4x Strips, 4x Hot Wings, 4x Nóżka Kentucky, 2x Frytki.",
-  "addedAt": "2026-11-26",
-  "validUntil": null,
-  "source": {
-   "label": "Kupony KFC Polska",
-   "url": "https://kfc.pl/kupony",
-   "priceVerifiedBy": "menu"
-  },
-  "slots": [
-   {
-    "id": "strips",
-    "label": "Strips",
-    "defaultItemId": "kfc-hot-spicy-strips",
-    "options": [
-     {
-      "itemId": "kfc-hot-spicy-strips",
-      "priceDeltaPln": 0
-     }
-    ],
-    "quantity": 4
-   },
-   {
-    "id": "wings",
-    "label": "Hot Wings",
-    "defaultItemId": "kfc-hot-wings",
-    "options": [
-     {
-      "itemId": "kfc-hot-wings",
-      "priceDeltaPln": 0
-     }
-    ],
-    "quantity": 4
-   },
-   {
-    "id": "nozka",
-    "label": "Nóżka",
-    "defaultItemId": "kfc-nozka-kentucky",
-    "options": [
-     {
-      "itemId": "kfc-nozka-kentucky",
-      "priceDeltaPln": 0
-     }
-    ],
-    "quantity": 4
-   },
-   {
-    "id": "frytki",
-    "label": "Frytki",
-    "defaultItemId": "kfc-frytki",
-    "options": [
-     {
-      "itemId": "kfc-frytki",
-      "priceDeltaPln": 0
-     }
-    ],
-    "quantity": 2
-   }
-  ],
-  "image": "./images/offers/kfc-kupon-kubelek-miesiaca.png"
- },
- {
-  "id": "kfc-kupon-2-za-1-twister-menu",
-  "brandId": "kfc",
-  "name": "2 za 1 Twister Menu",
-  "offerType": "coupon",
-  "pricePln": 29.49,
-  "priceNote": "Kupon KFC Polska (Twister + frytki + napój × 2).",
-  "description": "Płacisz za jedno Twister Menu, dostajesz dwa.",
-  "addedAt": "2026-11-26",
-  "validUntil": null,
-  "source": {
-   "label": "Kupony KFC Polska",
-   "url": "https://kfc.pl/kupony",
-   "priceVerifiedBy": "menu"
-  },
-  "slots": [
-   {
-    "id": "twister",
-    "label": "Twister",
-    "defaultItemId": "kfc-twister-classic",
-    "options": [
-     {
-      "itemId": "kfc-twister-classic",
-      "priceDeltaPln": 0
-     }
-    ],
-    "quantity": 2
-   },
-   {
-    "id": "frytki",
-    "label": "Frytki",
-    "defaultItemId": "kfc-frytki",
-    "options": [
-     {
-      "itemId": "kfc-frytki",
-      "priceDeltaPln": 0
-     }
-    ],
-    "quantity": 2
-   },
-   {
-    "id": "napoj",
-    "label": "Napój",
-    "defaultItemId": "kfc-pepsi-wielka-dolewka",
-    "options": [
-     {
-      "itemId": "kfc-pepsi-wielka-dolewka",
-      "priceDeltaPln": 0
-     }
-    ],
-    "quantity": 2
-   }
-  ],
-  "image": "./images/offers/kfc-kupon-2-za-1-twister-menu.png"
- },
- {
   "id": "kfc-kupon-kubelek-1-classic",
   "brandId": "kfc",
   "name": "Kubełek dla 1 osoby Classic",
@@ -1122,8 +969,8 @@
   "addedAt": "2026-11-26",
   "validUntil": null,
   "source": {
-   "label": "Kupony KFC Polska",
-   "url": "https://kfc.pl/kupony",
+   "label": "Kupony KFC Polska (aplikacja i strona)",
+   "url": "https://kfc.pl/menu/namiejscu",
    "priceVerifiedBy": "menu"
   },
   "slots": [
@@ -1178,7 +1025,7 @@
  {
   "id": "kfc-kupon-kubelek-1-hot-wings",
   "brandId": "kfc",
-  "name": "Kubełek dla 1 osoby Hot Wings",
+  "name": "Kubełek dla 1 os. Hot Wings",
   "offerType": "coupon",
   "pricePln": 14.95,
   "priceNote": "Kupon KFC Polska.",
@@ -1186,8 +1033,8 @@
   "addedAt": "2026-11-26",
   "validUntil": null,
   "source": {
-   "label": "Kupony KFC Polska",
-   "url": "https://kfc.pl/kupony",
+   "label": "Kupony KFC Polska (aplikacja i strona)",
+   "url": "https://kfc.pl/menu/namiejscu",
    "priceVerifiedBy": "menu"
   },
   "slots": [
@@ -1220,7 +1067,7 @@
  {
   "id": "kfc-kupon-kubelek-1-hot-shots",
   "brandId": "kfc",
-  "name": "Kubełek dla 1 osoby Hot Shots",
+  "name": "Kubełek dla 1 os. Hot Shots",
   "offerType": "coupon",
   "pricePln": 14.95,
   "priceNote": "Kupon KFC Polska.",
@@ -1228,8 +1075,8 @@
   "addedAt": "2026-11-26",
   "validUntil": null,
   "source": {
-   "label": "Kupony KFC Polska",
-   "url": "https://kfc.pl/kupony",
+   "label": "Kupony KFC Polska (aplikacja i strona)",
+   "url": "https://kfc.pl/menu/namiejscu",
    "priceVerifiedBy": "menu"
   },
   "slots": [
@@ -1257,5 +1104,579 @@
    }
   ],
   "image": "./images/offers/kfc-kupon-kubelek-1-hot-shots.png"
+ },
+ {
+  "id": "kfc-kupon-longer-cheeseburger",
+  "brandId": "kfc",
+  "name": "Longer + Cheeseburger",
+  "offerType": "coupon",
+  "pricePln": 10.0,
+  "priceNote": "Kupon KFC Polska.",
+  "description": "Longer i Cheeseburger w jednym kuponie.",
+  "addedAt": "2026-12-01",
+  "validUntil": null,
+  "source": {
+   "label": "Kupony KFC Polska (aplikacja i strona)",
+   "url": "https://kfc.pl/menu/namiejscu",
+   "priceVerifiedBy": "menu"
+  },
+  "slots": [
+   {
+    "id": "longer",
+    "label": "Longer",
+    "defaultItemId": "kfc-longer",
+    "options": [
+     {
+      "itemId": "kfc-longer",
+      "priceDeltaPln": 0
+     }
+    ]
+   },
+   {
+    "id": "cheeseburger",
+    "label": "Cheeseburger",
+    "defaultItemId": "kfc-cheeseburger",
+    "options": [
+     {
+      "itemId": "kfc-cheeseburger",
+      "priceDeltaPln": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "kfc-kupon-longer-cheeseburger-frytki",
+  "brandId": "kfc",
+  "name": "Longer + Cheeseburger + Duże Frytki",
+  "offerType": "coupon",
+  "pricePln": 15.0,
+  "priceNote": "Kupon KFC Polska.",
+  "description": "Longer, Cheeseburger i duże frytki.",
+  "addedAt": "2026-12-01",
+  "validUntil": null,
+  "source": {
+   "label": "Kupony KFC Polska (aplikacja i strona)",
+   "url": "https://kfc.pl/menu/namiejscu",
+   "priceVerifiedBy": "menu"
+  },
+  "slots": [
+   {
+    "id": "longer",
+    "label": "Longer",
+    "defaultItemId": "kfc-longer",
+    "options": [
+     {
+      "itemId": "kfc-longer",
+      "priceDeltaPln": 0
+     }
+    ]
+   },
+   {
+    "id": "cheeseburger",
+    "label": "Cheeseburger",
+    "defaultItemId": "kfc-cheeseburger",
+    "options": [
+     {
+      "itemId": "kfc-cheeseburger",
+      "priceDeltaPln": 0
+     }
+    ]
+   },
+   {
+    "id": "frytki",
+    "label": "Duże frytki",
+    "defaultItemId": "kfc-frytki-duze",
+    "options": [
+     {
+      "itemId": "kfc-frytki-duze",
+      "priceDeltaPln": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "kfc-kupon-longer-5-hot-wings-dolewka",
+  "brandId": "kfc",
+  "name": "Longer + 5 Hot Wings + Wielka Dolewka",
+  "offerType": "coupon",
+  "pricePln": 19.75,
+  "priceNote": "Kupon KFC Polska.",
+  "description": "Longer, pięć Hot Wings i Wielka Dolewka.",
+  "addedAt": "2026-12-01",
+  "validUntil": null,
+  "source": {
+   "label": "Kupony KFC Polska (aplikacja i strona)",
+   "url": "https://kfc.pl/menu/namiejscu",
+   "priceVerifiedBy": "menu"
+  },
+  "slots": [
+   {
+    "id": "longer",
+    "label": "Longer",
+    "defaultItemId": "kfc-longer",
+    "options": [
+     {
+      "itemId": "kfc-longer",
+      "priceDeltaPln": 0
+     }
+    ]
+   },
+   {
+    "id": "wings",
+    "label": "Hot Wings",
+    "defaultItemId": "kfc-hot-wings",
+    "options": [
+     {
+      "itemId": "kfc-hot-wings",
+      "priceDeltaPln": 0
+     }
+    ],
+    "quantity": 5
+   },
+   {
+    "id": "dolewka",
+    "label": "Wielka Dolewka",
+    "defaultItemId": "kfc-pepsi-wielka-dolewka",
+    "options": [
+     {
+      "itemId": "kfc-pepsi-wielka-dolewka",
+      "priceDeltaPln": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "kfc-kupon-longer-5-hot-wings-refill-2-wings",
+  "brandId": "kfc",
+  "name": "Longer & 5 Hot Wings & Refill & 2 Hot Wings Coupon",
+  "offerType": "coupon",
+  "pricePln": 24.74,
+  "priceNote": "Kupon KFC Polska.",
+  "description": "Longer, siedem Hot Wings i Wielka Dolewka.",
+  "addedAt": "2026-12-01",
+  "validUntil": null,
+  "source": {
+   "label": "Kupony KFC Polska (aplikacja i strona)",
+   "url": "https://kfc.pl/menu/namiejscu",
+   "priceVerifiedBy": "menu"
+  },
+  "slots": [
+   {
+    "id": "longer",
+    "label": "Longer",
+    "defaultItemId": "kfc-longer",
+    "options": [
+     {
+      "itemId": "kfc-longer",
+      "priceDeltaPln": 0
+     }
+    ]
+   },
+   {
+    "id": "wings",
+    "label": "Hot Wings",
+    "defaultItemId": "kfc-hot-wings",
+    "options": [
+     {
+      "itemId": "kfc-hot-wings",
+      "priceDeltaPln": 0
+     }
+    ],
+    "quantity": 7
+   },
+   {
+    "id": "dolewka",
+    "label": "Wielka Dolewka",
+    "defaultItemId": "kfc-pepsi-wielka-dolewka",
+    "options": [
+     {
+      "itemId": "kfc-pepsi-wielka-dolewka",
+      "priceDeltaPln": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "kfc-kupon-mega-pocket-frytki",
+  "brandId": "kfc",
+  "name": "Mega Pocket + Frytki",
+  "offerType": "coupon",
+  "pricePln": 20.0,
+  "priceNote": "Kupon KFC Polska.",
+  "description": "Mega Pocket z frytkami.",
+  "addedAt": "2026-12-01",
+  "validUntil": null,
+  "source": {
+   "label": "Kupony KFC Polska (aplikacja i strona)",
+   "url": "https://kfc.pl/menu/namiejscu",
+   "priceVerifiedBy": "menu"
+  },
+  "slots": [
+   {
+    "id": "pocket",
+    "label": "Mega Pocket",
+    "defaultItemId": "kfc-mega-pocket",
+    "options": [
+     {
+      "itemId": "kfc-mega-pocket",
+      "priceDeltaPln": 0
+     }
+    ]
+   },
+   {
+    "id": "frytki",
+    "label": "Frytki",
+    "defaultItemId": "kfc-frytki",
+    "options": [
+     {
+      "itemId": "kfc-frytki",
+      "priceDeltaPln": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "kfc-kupon-wrapper-kentucky-gold-fries",
+  "brandId": "kfc",
+  "name": "Kentucky Gold Wrapper + Fries",
+  "offerType": "coupon",
+  "pricePln": 22.0,
+  "priceNote": "Kupon KFC Polska.",
+  "description": "Wrapper Kentucky Gold z frytkami.",
+  "addedAt": "2026-12-01",
+  "validUntil": null,
+  "source": {
+   "label": "Kupony KFC Polska (aplikacja i strona)",
+   "url": "https://kfc.pl/menu/namiejscu",
+   "priceVerifiedBy": "menu"
+  },
+  "slots": [
+   {
+    "id": "wrapper",
+    "label": "Wrapper Kentucky Gold",
+    "defaultItemId": "kfc-wrapper-kentucky-gold",
+    "options": [
+     {
+      "itemId": "kfc-wrapper-kentucky-gold",
+      "priceDeltaPln": 0
+     }
+    ]
+   },
+   {
+    "id": "frytki",
+    "label": "Duże frytki",
+    "defaultItemId": "kfc-frytki-duze",
+    "options": [
+     {
+      "itemId": "kfc-frytki-duze",
+      "priceDeltaPln": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "kfc-kupon-grander-2-strips-kubelek-frytek-dip",
+  "brandId": "kfc",
+  "name": "Grander & 2 x Strips & Bucket Fires & Dip Coupon",
+  "offerType": "coupon",
+  "pricePln": 30.0,
+  "priceNote": "Kupon KFC Polska.",
+  "description": "Grander, dwa Stripsy, kubełek frytek i dip Kentucky Gold.",
+  "addedAt": "2026-12-01",
+  "validUntil": null,
+  "source": {
+   "label": "Kupony KFC Polska (aplikacja i strona)",
+   "url": "https://kfc.pl/menu/namiejscu",
+   "priceVerifiedBy": "menu"
+  },
+  "slots": [
+   {
+    "id": "grander",
+    "label": "Grander",
+    "defaultItemId": "kfc-grander",
+    "options": [
+     {
+      "itemId": "kfc-grander",
+      "priceDeltaPln": 0
+     }
+    ]
+   },
+   {
+    "id": "strips",
+    "label": "Strips",
+    "defaultItemId": "kfc-hot-spicy-strips",
+    "options": [
+     {
+      "itemId": "kfc-hot-spicy-strips",
+      "priceDeltaPln": 0
+     }
+    ],
+    "quantity": 2
+   },
+   {
+    "id": "frytki",
+    "label": "Kubełek frytek",
+    "defaultItemId": "kfc-frytki-kubelek",
+    "options": [
+     {
+      "itemId": "kfc-frytki-kubelek",
+      "priceDeltaPln": 0
+     }
+    ]
+   },
+   {
+    "id": "dip",
+    "label": "Dip Kentucky Gold",
+    "defaultItemId": "kfc-sos-kentucky-gold-dip",
+    "options": [
+     {
+      "itemId": "kfc-sos-kentucky-gold-dip",
+      "priceDeltaPln": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "kfc-kupon-kubelek-20-hot-wings",
+  "brandId": "kfc",
+  "name": "Kubełek 20 Hot Wings",
+  "offerType": "coupon",
+  "pricePln": 29.73,
+  "priceNote": "Kupon KFC Polska.",
+  "description": "Kubełek z dwudziestoma Hot Wings.",
+  "addedAt": "2026-12-01",
+  "validUntil": null,
+  "source": {
+   "label": "Kupony KFC Polska (aplikacja i strona)",
+   "url": "https://kfc.pl/menu/namiejscu",
+   "priceVerifiedBy": "menu"
+  },
+  "slots": [
+   {
+    "id": "wings",
+    "label": "Hot Wings",
+    "defaultItemId": "kfc-hot-wings",
+    "options": [
+     {
+      "itemId": "kfc-hot-wings",
+      "priceDeltaPln": 0
+     }
+    ],
+    "quantity": 20
+   }
+  ]
+ },
+ {
+  "id": "kfc-kupon-kubelek-1-classic-dolewka",
+  "brandId": "kfc",
+  "name": "Kubełek dla 1 os. Classic z Wielką Dolewką",
+  "offerType": "coupon",
+  "pricePln": 18.7,
+  "priceNote": "Kupon KFC Polska.",
+  "description": "Kubełek dla jednej osoby Classic z Wielką Dolewką.",
+  "addedAt": "2026-12-01",
+  "validUntil": null,
+  "source": {
+   "label": "Kupony KFC Polska (aplikacja i strona)",
+   "url": "https://kfc.pl/menu/namiejscu",
+   "priceVerifiedBy": "menu"
+  },
+  "slots": [
+   {
+    "id": "nozka",
+    "label": "Nóżka",
+    "defaultItemId": "kfc-nozka-kentucky",
+    "options": [
+     {
+      "itemId": "kfc-nozka-kentucky",
+      "priceDeltaPln": 0
+     }
+    ]
+   },
+   {
+    "id": "wings",
+    "label": "Hot Wings",
+    "defaultItemId": "kfc-hot-wings",
+    "options": [
+     {
+      "itemId": "kfc-hot-wings",
+      "priceDeltaPln": 0
+     }
+    ],
+    "quantity": 2
+   },
+   {
+    "id": "bites",
+    "label": "Bites",
+    "defaultItemId": "kfc-hot-spicy-bites-45g",
+    "options": [
+     {
+      "itemId": "kfc-hot-spicy-bites-45g",
+      "priceDeltaPln": 0
+     }
+    ]
+   },
+   {
+    "id": "frytki",
+    "label": "Frytki",
+    "defaultItemId": "kfc-frytki",
+    "options": [
+     {
+      "itemId": "kfc-frytki",
+      "priceDeltaPln": 0
+     }
+    ]
+   },
+   {
+    "id": "dolewka",
+    "label": "Wielka Dolewka",
+    "defaultItemId": "kfc-pepsi-wielka-dolewka",
+    "options": [
+     {
+      "itemId": "kfc-pepsi-wielka-dolewka",
+      "priceDeltaPln": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "kfc-kupon-kubelek-1-hot-wings-dolewka",
+  "brandId": "kfc",
+  "name": "Kubełek dla 1 os. Hot Wings z Wielką Dolewką",
+  "offerType": "coupon",
+  "pricePln": 18.7,
+  "priceNote": "Kupon KFC Polska.",
+  "description": "Sześć Hot Wings, frytki i Wielka Dolewka.",
+  "addedAt": "2026-12-01",
+  "validUntil": null,
+  "source": {
+   "label": "Kupony KFC Polska (aplikacja i strona)",
+   "url": "https://kfc.pl/menu/namiejscu",
+   "priceVerifiedBy": "menu"
+  },
+  "slots": [
+   {
+    "id": "wings",
+    "label": "Hot Wings",
+    "defaultItemId": "kfc-hot-wings",
+    "options": [
+     {
+      "itemId": "kfc-hot-wings",
+      "priceDeltaPln": 0
+     }
+    ],
+    "quantity": 6
+   },
+   {
+    "id": "frytki",
+    "label": "Frytki",
+    "defaultItemId": "kfc-frytki",
+    "options": [
+     {
+      "itemId": "kfc-frytki",
+      "priceDeltaPln": 0
+     }
+    ]
+   },
+   {
+    "id": "dolewka",
+    "label": "Wielka Dolewka",
+    "defaultItemId": "kfc-pepsi-wielka-dolewka",
+    "options": [
+     {
+      "itemId": "kfc-pepsi-wielka-dolewka",
+      "priceDeltaPln": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "kfc-kupon-kubelek-1-hot-shots-dolewka",
+  "brandId": "kfc",
+  "name": "Kubełek dla 1 os. Hot Shots z Wielką Dolewką",
+  "offerType": "coupon",
+  "pricePln": 18.7,
+  "priceNote": "Kupon KFC Polska.",
+  "description": "Bites, frytki i Wielka Dolewka.",
+  "addedAt": "2026-12-01",
+  "validUntil": null,
+  "source": {
+   "label": "Kupony KFC Polska (aplikacja i strona)",
+   "url": "https://kfc.pl/menu/namiejscu",
+   "priceVerifiedBy": "menu"
+  },
+  "slots": [
+   {
+    "id": "bites",
+    "label": "Bites",
+    "defaultItemId": "kfc-hot-spicy-bites-120g",
+    "options": [
+     {
+      "itemId": "kfc-hot-spicy-bites-120g",
+      "priceDeltaPln": 0
+     }
+    ]
+   },
+   {
+    "id": "frytki",
+    "label": "Frytki",
+    "defaultItemId": "kfc-frytki",
+    "options": [
+     {
+      "itemId": "kfc-frytki",
+      "priceDeltaPln": 0
+     }
+    ]
+   },
+   {
+    "id": "dolewka",
+    "label": "Wielka Dolewka",
+    "defaultItemId": "kfc-pepsi-wielka-dolewka",
+    "options": [
+     {
+      "itemId": "kfc-pepsi-wielka-dolewka",
+      "priceDeltaPln": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "kfc-kupon-mala-kawa-5",
+  "brandId": "kfc",
+  "name": "Dowolna Kawa mała za 5 zł",
+  "offerType": "coupon",
+  "pricePln": 4.75,
+  "priceNote": "Kupon KFC Polska.",
+  "description": "Mała kawa w cenie kuponowej.",
+  "addedAt": "2026-12-01",
+  "validUntil": null,
+  "source": {
+   "label": "Kupony KFC Polska (aplikacja i strona)",
+   "url": "https://kfc.pl/menu/namiejscu",
+   "priceVerifiedBy": "menu"
+  },
+  "slots": [
+   {
+    "id": "kawa",
+    "label": "Kawa",
+    "defaultItemId": "kfc-americano-200",
+    "options": [
+     {
+      "itemId": "kfc-americano-200",
+      "priceDeltaPln": 0
+     }
+    ]
+   }
+  ]
  }
 ]

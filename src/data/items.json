@@ -1104,13 +1104,13 @@
    "proteinG": 37,
    "fatG": 38,
    "carbsG": 61,
-   "sugarsG": 15,
+   "sugarsG": 14.7,
    "saltG": 6.54,
    "satFatG": 8.4
   },
   "source": {
    "sourceId": "kfc-pl-official",
-   "tableRowName": "Grander",
+   "tableRowName": "Grander Burger",
    "verified": "official"
   },
   "image": "./images/items/kfc-grander.png"
@@ -1133,7 +1133,7 @@
   },
   "source": {
    "sourceId": "kfc-pl-official",
-   "tableRowName": "Zinger",
+   "tableRowName": "Zinger Burger",
    "verified": "official"
   },
   "image": "./images/items/kfc-zinger.png"
@@ -1148,7 +1148,7 @@
    "kcal": 309,
    "kj": 1300,
    "proteinG": 15,
-   "fatG": 8.1,
+   "fatG": 8,
    "carbsG": 43,
    "sugarsG": 9.4,
    "saltG": 2.4,
@@ -1202,7 +1202,7 @@
   },
   "source": {
    "sourceId": "kfc-pl-official",
-   "tableRowName": "Twister Classic",
+   "tableRowName": "Twister",
    "verified": "official"
   },
   "image": "./images/items/kfc-twister-classic.png"
@@ -1242,7 +1242,7 @@
    "proteinG": 35,
    "fatG": 38,
    "carbsG": 53,
-   "sugarsG": 11,
+   "sugarsG": 10.6,
    "saltG": 3.73,
    "satFatG": 14
   },
@@ -1265,13 +1265,13 @@
    "proteinG": 42,
    "fatG": 77,
    "carbsG": 91,
-   "sugarsG": 16,
+   "sugarsG": 15.8,
    "saltG": 7.35,
    "satFatG": 15
   },
   "source": {
    "sourceId": "kfc-pl-official",
-   "tableRowName": "Wrapper Kentucky Gold",
+   "tableRowName": "Kentucky Gold Wrapper",
    "verified": "official"
   },
   "image": "./images/items/kfc-wrapper-kentucky-gold.png"
@@ -1288,7 +1288,7 @@
    "proteinG": 18,
    "fatG": 21,
    "carbsG": 58,
-   "sugarsG": 5,
+   "sugarsG": 4.9,
    "saltG": 2.28,
    "satFatG": 3.4
   },
@@ -1311,7 +1311,7 @@
    "proteinG": 23,
    "fatG": 16,
    "carbsG": 52,
-   "sugarsG": 4,
+   "sugarsG": 3.5,
    "saltG": 1.49,
    "satFatG": 2.4
   },
@@ -1332,7 +1332,7 @@
    "kcal": 202,
    "kj": 844,
    "proteinG": 3,
-   "fatG": 8.4,
+   "fatG": 8,
    "carbsG": 30,
    "sugarsG": 0.2,
    "saltG": 0.51,
@@ -1354,7 +1354,7 @@
   "nutrition": {
    "kcal": 290,
    "kj": 1213,
-   "proteinG": 4.1,
+   "proteinG": 4,
    "fatG": 12,
    "carbsG": 43,
    "sugarsG": 0.3,
@@ -1363,7 +1363,7 @@
   },
   "source": {
    "sourceId": "kfc-pl-official",
-   "tableRowName": "Frytki duże",
+   "tableRowName": "Duże Frytki",
    "verified": "official"
   },
   "image": "./images/items/kfc-frytki-duze.png"
@@ -1377,7 +1377,7 @@
   "nutrition": {
    "kcal": 605,
    "kj": 2532,
-   "proteinG": 8.6,
+   "proteinG": 9,
    "fatG": 26,
    "carbsG": 89,
    "sugarsG": 0.7,
@@ -1386,7 +1386,7 @@
   },
   "source": {
    "sourceId": "kfc-pl-official",
-   "tableRowName": "Frytki kubełek",
+   "tableRowName": "Kubełek Frytek",
    "verified": "official"
   },
   "image": "./images/items/kfc-frytki-kubelek.png"
@@ -1400,16 +1400,16 @@
   "nutrition": {
    "kcal": 108,
    "kj": 446,
-   "proteinG": 0.2,
+   "proteinG": 0,
    "fatG": 9,
-   "carbsG": 7,
+   "carbsG": 6.5,
    "sugarsG": 5.3,
    "saltG": 0.45,
    "satFatG": 0.7
   },
   "source": {
    "sourceId": "kfc-pl-official",
-   "tableRowName": "Sos Kentucky Gold dip",
+   "tableRowName": "Sos Kentucky Gold",
    "verified": "official"
   },
   "image": "./images/items/kfc-sos-kentucky-gold-dip.png"
@@ -1423,7 +1423,7 @@
   "nutrition": {
    "kcal": 43,
    "kj": 182,
-   "proteinG": 0.1,
+   "proteinG": 0,
    "fatG": 0,
    "carbsG": 11,
    "sugarsG": 8.3,
@@ -1432,7 +1432,7 @@
   },
   "source": {
    "sourceId": "kfc-pl-official",
-   "tableRowName": "Sos orientalny ( Słodkie chilli) dip",
+   "tableRowName": "Sos Sweet Chili",
    "verified": "official"
   }
  },
@@ -1450,7 +1450,7 @@
    "carbsG": 18,
    "sugarsG": 3,
    "saltG": 0.54,
-   "satFatG": 0.6
+   "satFatG": 1
   },
   "source": {
    "sourceId": "kfc-pl-official",
@@ -1499,7 +1499,7 @@
   },
   "source": {
    "sourceId": "kfc-pl-official",
-   "tableRowName": "Espresso 50 ml (bez cukru)",
+   "tableRowName": "Kawa Espresso 50 ml",
    "verified": "official"
   },
   "image": "./images/items/kfc-espresso-50.png"
@@ -1522,7 +1522,7 @@
   },
   "source": {
    "sourceId": "kfc-pl-official",
-   "tableRowName": "Americano 200 ml (bez cukru)",
+   "tableRowName": "Kawa Americano",
    "verified": "official"
   },
   "image": "./images/items/kfc-americano-200.png"
@@ -1537,7 +1537,7 @@
    "kcal": 169,
    "kj": 708,
    "proteinG": 15,
-   "fatG": 9.5,
+   "fatG": 10,
    "carbsG": 6.1,
    "sugarsG": 0.3,
    "saltG": 1.41,
@@ -1639,7 +1639,7 @@
   },
   "source": {
    "sourceId": "kfc-pl-official",
-   "tableRowName": "Shake Mocno waniliowy",
+   "tableRowName": "Shake Wanilia",
    "verified": "official",
    "note": "kupon nie podaje smaku — przyjęto waniliowy (najniższy kcal/100 ml); inne smaki 279-355 kcal"
   },
@@ -1658,13 +1658,13 @@
    "proteinG": 36,
    "fatG": 45,
    "carbsG": 78,
-   "sugarsG": 14,
+   "sugarsG": 14.1,
    "saltG": 4.99,
-   "satFatG": 8
+   "satFatG": 8.3
   },
   "source": {
    "sourceId": "kfc-pl-official",
-   "tableRowName": "Grander Kentucky Gold",
+   "tableRowName": "Grander Kentucky Gold Burger",
    "verified": "official"
   }
  }

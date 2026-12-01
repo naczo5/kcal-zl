@@ -3,10 +3,10 @@
     "id": "kfc-pl-official",
     "brandId": "kfc",
     "kind": "nutrition-official",
-    "title": "KFC Polska — Tabela wartości odżywczych (AmRest, stan 25.11.2025)",
+    "title": "KFC Polska — Tabela wartości odżywczych (AmRest, stan 07.04.2026)",
     "sourceUrl": "https://kfc.pl/wartosci-odzywcze",
-    "fetchedAt": "2026-11-26",
-    "itemCount": 193
+    "fetchedAt": "2026-12-01",
+    "itemCount": 207
   },
   {
     "id": "mcdonalds-pl-2026-11",
