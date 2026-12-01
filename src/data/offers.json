@@ -1678,5 +1678,97 @@
     ]
    }
   ]
+ },
+ {
+  "id": "kfc-kupon-qurrito-grande-kentucky-gold-fries",
+  "brandId": "kfc",
+  "name": "Qurrito Grande + Kentucky Gold Fries",
+  "offerType": "coupon",
+  "pricePln": 23.0,
+  "priceNote": "Kupon KFC Polska.",
+  "description": "Qurrito Grande z frytkami Kentucky Gold.",
+  "addedAt": "2026-12-01",
+  "validUntil": null,
+  "source": {
+   "label": "Kupony KFC Polska (aplikacja i strona)",
+   "url": "https://kfc.pl/menu/namiejscu",
+   "priceVerifiedBy": "menu"
+  },
+  "slots": [
+   {
+    "id": "qurrito",
+    "label": "Qurrito Grande",
+    "defaultItemId": "kfc-qurrito-grande",
+    "options": [
+     {
+      "itemId": "kfc-qurrito-grande",
+      "priceDeltaPln": 0
+     }
+    ]
+   },
+   {
+    "id": "frytki",
+    "label": "Kentucky Gold Fries",
+    "defaultItemId": "kfc-kentucky-gold-fries",
+    "options": [
+     {
+      "itemId": "kfc-kentucky-gold-fries",
+      "priceDeltaPln": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "kfc-kupon-qurrito-grande-kentucky-gold-fries-wings",
+  "brandId": "kfc",
+  "name": "Qurrito Grande + Kentucky Gold Fries + 2x Hot Wings",
+  "offerType": "coupon",
+  "pricePln": 27.99,
+  "priceNote": "Kupon KFC Polska.",
+  "description": "Qurrito Grande, frytki Kentucky Gold i dwa Hot Wings.",
+  "addedAt": "2026-12-01",
+  "validUntil": null,
+  "source": {
+   "label": "Kupony KFC Polska (aplikacja i strona)",
+   "url": "https://kfc.pl/menu/namiejscu",
+   "priceVerifiedBy": "menu"
+  },
+  "slots": [
+   {
+    "id": "qurrito",
+    "label": "Qurrito Grande",
+    "defaultItemId": "kfc-qurrito-grande",
+    "options": [
+     {
+      "itemId": "kfc-qurrito-grande",
+      "priceDeltaPln": 0
+     }
+    ]
+   },
+   {
+    "id": "frytki",
+    "label": "Kentucky Gold Fries",
+    "defaultItemId": "kfc-kentucky-gold-fries",
+    "options": [
+     {
+      "itemId": "kfc-kentucky-gold-fries",
+      "priceDeltaPln": 0
+     }
+    ]
+   },
+   {
+    "id": "wings",
+    "label": "Hot Wings",
+    "defaultItemId": "kfc-hot-wings",
+    "options": [
+     {
+      "itemId": "kfc-hot-wings",
+      "priceDeltaPln": 0
+     }
+    ],
+    "quantity": 2
+   }
+  ]
  }
 ]

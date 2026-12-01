@@ -1667,5 +1667,49 @@
    "tableRowName": "Grander Kentucky Gold Burger",
    "verified": "official"
   }
+ },
+ {
+  "id": "kfc-qurrito-grande",
+  "brandId": "kfc",
+  "name": "Qurrito Grande",
+  "category": "wrap",
+  "portionLabel": "1 szt. (320 g)",
+  "nutrition": {
+   "kcal": 1078,
+   "kj": 4509,
+   "proteinG": 46,
+   "fatG": 64,
+   "carbsG": 80,
+   "sugarsG": 15.7,
+   "saltG": 5.06,
+   "satFatG": 20
+  },
+  "source": {
+   "sourceId": "kfc-pl-official",
+   "tableRowName": "Qurrito Grande",
+   "verified": "official"
+  }
+ },
+ {
+  "id": "kfc-kentucky-gold-fries",
+  "brandId": "kfc",
+  "name": "Kentucky Gold Fries",
+  "category": "fries",
+  "portionLabel": "155 g",
+  "nutrition": {
+   "kcal": 473,
+   "kj": 1972,
+   "proteinG": 6,
+   "fatG": 26,
+   "carbsG": 49.6,
+   "sugarsG": 7.4,
+   "saltG": 1.09,
+   "satFatG": 4.3
+  },
+  "source": {
+   "sourceId": "kfc-pl-official",
+   "tableRowName": "Kentucky Gold Fries",
+   "verified": "official"
+  }
  }
 ]
