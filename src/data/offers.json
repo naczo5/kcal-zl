@@ -2238,36 +2238,6 @@
   ]
  },
  {
-  "id": "kfc-oferta-kubelek-20-hot-wings",
-  "brandId": "kfc",
-  "name": "Kubełek 20 Hot Wings",
-  "offerType": "regular",
-  "pricePln": 29.73,
-  "priceNote": "Cena z menu na miejscu.",
-  "description": "Kubełek z dwudziestoma Hot Wings.",
-  "addedAt": "2026-12-01",
-  "validUntil": null,
-  "source": {
-   "label": "Menu KFC Polska (ceny na miejscu)",
-   "url": "https://kfc.pl/menu/namiejscu",
-   "priceVerifiedBy": "menu"
-  },
-  "slots": [
-   {
-    "id": "main",
-    "label": "Kubełek 20 Hot Wings",
-    "defaultItemId": "kfc-hot-wings",
-    "options": [
-     {
-      "itemId": "kfc-hot-wings",
-      "priceDeltaPln": 0
-     }
-    ],
-    "quantity": 20
-   }
-  ]
- },
- {
   "id": "kfc-oferta-3-strips-sos",
   "brandId": "kfc",
   "name": "3 Hot & Spicy Strips + sos",
